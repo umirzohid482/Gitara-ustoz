@@ -1,0 +1,6 @@
+{
+  "name": "Tor Studio — Gitara Maktabi",
+  "description": "Gitara chalishni noldan professional darajagacha o'rgatuvchi interaktiv studiya: jonli grif, akkordlar kutubxonasi, ritm metronomi va mikrofon tyuneri.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
